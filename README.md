@@ -6,7 +6,7 @@ I develop my skills through university projects and practical work involving mac
 
 ## Education
 
-**B.Sc. in Artificial Intelligence Engineering**  
+**B.Sc. in Artificial Intelligence**  
 University of Jeddah  
 Expected Graduation: 2028
 
