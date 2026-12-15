@@ -1,6 +1,6 @@
 # Hi, I'm Abdullah Bafageeh
 
-Artificial Intelligence Engineering student at the University of Jeddah, interested in Machine Learning, Deep Learning, and Robotics.
+Artificial Intelligence student at the University of Jeddah, interested in Machine Learning, Deep Learning, and Robotics.
 
 I develop my skills through university projects and practical work involving machine learning models, data analysis, and software development.
 
