@@ -2,7 +2,7 @@
 
 Artificial Intelligence Engineering student at the University of Jeddah, interested in Machine Learning, Deep Learning, and Robotics.
 
-I'm currently developing my skills through university projects and practical work in AI and software development.
+I develop my skills through university projects and practical work involving machine learning models, data analysis, and software development.
 
 ## Education
 
@@ -24,7 +24,7 @@ Expected Graduation: 2028
 Machine learning-based financial fraud detection using neural network architectures.
 
 **Epileptic Seizure Detection using XGBoost**  
-EEG-based seizure classification using feature engineering and machine learning.
+EEG-based seizure classification using feature engineering and machine learning models.
 
 **AMCL Localization in ROS 2**  
 TurtleBot3 localization experiments using ROS 2, Gazebo, Nav2, and AMCL.
@@ -43,4 +43,3 @@ University team project involving project planning and scheduling using Microsof
 
 - [LinkedIn](https://www.linkedin.com/in/abdullah-bafageeh-961132266/)
 - [GitHub](https://github.com/ABafageeh)
-
