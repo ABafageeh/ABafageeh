@@ -2,7 +2,7 @@
 
 Artificial Intelligence student at the University of Jeddah, interested in Machine Learning, Deep Learning, and Robotics.
 
-I develop my skills through university projects and practical work involving machine learning models, data analysis, and software development.
+I have worked on university projects involving machine learning, data analysis, and software development, using Python and other technical tools. I'm always looking to learn new things and improve my skills through practical projects.
 
 ## Education
 
